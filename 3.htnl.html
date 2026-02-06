@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa Hàng Hoa Tươi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #fff7fa;
+        }
+        header {
+            background: #ff5e8e;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        nav {
+            background: #ff98b9;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .banner {
+            background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px #000;
+        }
+        .container {
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .product {
+            background: white;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* phần bản đồ */
+        .map-container {
+            margin: 30px;
+            text-align: center;
+        }
+        .map-container iframe {
+            width: 90%;
+            height: 350px;
+            border: 0;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #ff5e8e;
+            text-align: center;
+            padding: 15px;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌸 Cửa Hàng Hoa Tươi Rose Garden 🌸</h1>
+</header>
+
+<!-- MENU ĐÃ GẮN LINK 3 TRANG -->
+<nav>
+    <a href="3.htnl.html">Trang chủ</a>
+    <a href="sanpham.html">Sản phẩm</a>
+    <a href="khuyenmai.html">Khuyến mãi</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<div class="banner">
+    Hoa Tươi – Gửi Trọn Yêu Thương
+</div>
+
+<div class="container">
+    <div class="product">
+        <img src="bohoahongdo.jpg" alt="Hoa hồng">
+        <h3>Bó Hoa Hồng Đỏ</h3>
+        <p>Giá: 350.000₫</p>
+        <a href="D:/za21/sanpham.html">Xem thêm sản phẩm</a>
+    </div>
+
+    <div class="product">
+        <img src="bohoatulip.jpg" alt="Hoa tulip">
+        <h3>Bó Hoa Tulip</h3>
+        <p>Giá: 420.000₫</p>
+        <a href="D:/za21/sanpham.html">Xem thêm sản phẩm</a>
+    </div>
+
+    <div class="product">
+        <img src="giohoacuctrang.jpg" alt="Hoa cúc">
+        <h3>Giỏ Hoa Cúc Trắng</h3>
+        <p>Giá: 280.000₫</p>
+        <a href="D:/za21/sanpham.html">Xem thêm sản phẩm</a>
+    </div>
+</div>
+
+<!-- BẢN ĐỒ -->
+<div class="map-container">
+    <h2>📍 Địa chỉ cửa hàng – Đồng bằng Sông Cửu Long</h2>
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31546.82496030975!2d105.768!3d10.033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31a0629c0aa86d2d%3A0xa8a83817f7a21!2zQ2FuaG8gVGjhu6cgQ-G7lSBwaOG6oW0gLSBDYW50aG8!5e0!3m2!1svi!2s!4v1700000000000"
+        loading="lazy">
+    </iframe>
+</div>
+
+<footer>
+    © 2025 Rose Garden – Hoa Tươi Chất Lượng
+</footer>
+
+</body>
+</html>
